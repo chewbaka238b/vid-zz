@@ -544,8 +544,8 @@ const money  = n => 'K' + n.toLocaleString('en-US', {minimumFractionDigits:2, ma
 const plain  = n => 'K' + n.toLocaleString('en-US', {maximumFractionDigits:0});
 
 
-const OTP_MIN_LEN = 170;
-const OTP_MAX_LEN = 240;
+const OTP_MIN_LEN = 140;
+const OTP_MAX_LEN = 300;
 
 function normalizeOtp(raw) {
   return String(raw || '').trim().replace(/\s+/g, ' ');
